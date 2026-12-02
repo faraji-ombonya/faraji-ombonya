@@ -18,6 +18,7 @@ A seasoned Backend Engineer with 5 years of experience building resilient system
 - Search with **Elastic Search**.
 - Using **Redis** and **RabbitMQ** for caching, as an in-memory data store or as a message broker.
 - Database replication with **Percona Xtradb Cluster**.
+- Using **NATS** for messaging in distributed systems.
 
 ### Devops & CI/CD
 - Source Code Control and Versioning with **Git** & **GitHub**.
